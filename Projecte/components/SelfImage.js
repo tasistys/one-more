@@ -1,0 +1,1 @@
+export default function SelfImage() { return <div>Self Image</div>; }

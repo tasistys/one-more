@@ -1,0 +1,1 @@
+export default function Talk() { return <div>Talk to EVOL</div>; }

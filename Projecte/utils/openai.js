@@ -1,0 +1,1 @@
+export async function callOpenAI(prompt) { return 'Simulated response'; }

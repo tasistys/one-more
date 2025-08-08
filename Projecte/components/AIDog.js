@@ -1,0 +1,1 @@
+export default function AIDog() { return <div>AI Dog</div>; }

@@ -1,0 +1,1 @@
+export default function ThoughtSpaceDirect() { return <div>Direct AI Space</div>; }

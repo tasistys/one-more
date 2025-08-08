@@ -1,0 +1,1 @@
+export default function FloatingCam() { return <div>Camera</div>; }
